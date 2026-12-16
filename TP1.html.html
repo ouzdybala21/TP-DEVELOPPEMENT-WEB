@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f8fafc; color: #1e293b; }
+    header, footer { background: #1e3a8a; color: white; padding: 24px; text-align: center; }
+    .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding: 24px; max-width: 960px; margin: auto; }
+    .carte, form { background: white; padding: 18px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .carte { transition: transform 0.2s; }
+    .carte:hover { transform: translateY(-3px); }
+    form { grid-column: 1 / -1; display: grid; gap: 8px; }
+    input, textarea { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+    button { padding: 12px; border: none; border-radius: 6px; background: #1e3a8a; color: white; cursor: pointer; }
+    button:hover { background: #2563eb; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Profil Développeur - L2</h1>
+    <p>Ousmane SOW, étudiant en Licence 2 SESINE à l'IPROSI</p>
+  </header>
+
+  <main class="grille">
+    <article class="carte">
+      <h2>Projet 1</h2>
+      <p>Réalisation du TP1 de Developpement WEB.</p>
+    </article>
+    <article class="carte">
+      <h2>Projet 2</h2>
+      <p>Compétences : HTML5, CSS3.</p>
+    </article>
+
+    <form>
+      <h2>Me contacter</h2>
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Ousmane SOW</p>
+  </footer>
+</body>
+</html>

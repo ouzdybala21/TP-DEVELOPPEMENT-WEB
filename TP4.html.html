@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <header class="bg-gradient-to-r from-indigo-600 to-cyan-600 text-white py-10 px-6 text-center">
+    <h1 class="text-2xl font-bold">Portail Étudiant</h1>
+    <p class="text-indigo-100 text-sm mt-1">Licence 2 : modules, projets et inscription</p>
+  </header>
+
+  <section class="max-w-5xl mx-auto px-6 pt-6">
+    <h2 class="text-lg font-bold">Présentation</h2>
+    <p class="text-sm text-slate-600 mt-1">Ce portail permet aux étudiants de suivre leurs modules et de s'inscrire.</p>
+  </section>
+
+  <main class="max-w-5xl mx-auto p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
+      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800">En cours</span>
+      <h2 class="text-base font-bold mt-3">Développement web</h2>
+      <p class="text-sm text-slate-600 mt-1">HTML, CSS, Bootstrap et Tailwind.</p>
+    </div>
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
+      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Terminé</span>
+      <h2 class="text-base font-bold mt-3">Système d'exploitation</h2>
+      <p class="text-sm text-slate-600 mt-1">Administration à distance avec OpenSSH.</p>
+    </div>
+    <div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
+      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-cyan-100 text-cyan-800">À venir</span>
+      <h2 class="text-base font-bold mt-3">Projet intégrateur</h2>
+      <p class="text-sm text-slate-600 mt-1">Réalisation d'une application complète.</p>
+    </div>
+  </main>
+
+  <section class="max-w-md mx-auto px-6 pb-8">
+    <form class="bg-white p-5 rounded-xl shadow space-y-3">
+      <h2 class="text-lg font-bold">Inscription</h2>
+      <input type="text" placeholder="Nom et prénom" required class="w-full border rounded-lg p-2">
+      <input type="email" placeholder="Email" required class="w-full border rounded-lg p-2">
+      <button type="submit" class="w-full bg-indigo-600 text-white rounded-lg p-2 hover:bg-indigo-700 transition">S'inscrire</button>
+    </form>
+  </section>
+</body>
+</html>
